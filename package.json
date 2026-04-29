@@ -1,0 +1,14 @@
+{
+  "name": "bo-ming-line-bot",
+  "version": "1.0.0",
+  "description": "博小鳴 LINE Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@line/bot-sdk": "^9.3.0",
+    "@google/generative-ai": "^0.21.0",
+    "express": "^4.18.2"
+  }
+}
